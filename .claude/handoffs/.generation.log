@@ -1,0 +1,6 @@
+[2026-11-14 22:08:35] handoff écrit : /Users/Paolo/Documents/CLAUDE LOCAL/CLIENTS/ALBERTO DECO/.claude/handoffs/2026-11-14-2208-session.md
+[2026-11-14 22:08:35] tâches à créer détectées : []
+[2026-11-14 22:08:36] état chaud mis à jour : /Users/Paolo/Documents/CLAUDE LOCAL/CLIENTS/ALBERTO DECO/.claude/handoffs/etat-projet.json
+curl: (28) Connection timed out after 15005 milliseconds
+[2026-11-14 22:08:51] push Supabase/Qdrant échoué — handoff reste local uniquement
+[2026-11-14 22:08:51] hook — PROJECT_STATUS.md mis à jour
