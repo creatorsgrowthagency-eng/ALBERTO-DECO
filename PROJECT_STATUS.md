@@ -8,6 +8,25 @@
 
 ---
 
+
+## 2026-11-14 — néant
+
+**Statut** : en-pause · **Avancement** : n/d
+
+**Fait** :
+- néant
+
+**Décidé** :
+- néant
+
+**Bloqué** :
+- néant
+
+**Prochaine action** : néant
+
+*Entrée générée automatiquement par le rituel de fin de session (source : 2026-11-14-2208-session.md).*
+
+---
 ## 1. Objectif du projet
 
 Site vitrine bilingue (FR/EN) one-page pour Alberto Deco (rénovation/peinture, Brabant wallon, Belgique).
